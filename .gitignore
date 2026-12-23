@@ -1,0 +1,27 @@
+# Sensitive / private folder & credentials
+devops aws pem/
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+*pass*.txt
+
+# Node.js
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS & Windows junk files
+__MACOSX/
+.DS_Store
+._*
+Thumbs.db
+Desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
